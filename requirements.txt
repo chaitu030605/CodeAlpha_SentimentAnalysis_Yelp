@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy
+matplotlib
+seaborn
+scipy
+jupyter
+wordcloud
+scikit-learn
+vaderSentiment
+textblob
